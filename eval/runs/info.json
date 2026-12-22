@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz, 4 vCPU",
+  "embedding_model": "BAAI/bge-m3",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "dtype": "bfloat16",
+  "generator": "ollama/gemma3:4b",
+  "judge": "ollama/qwen2.5:14b",
+  "chunks": 653,
+  "chunk_words": 220,
+  "chunk_overlap_words": 40,
+  "candidate_k": 20,
+  "top_k": 5,
+  "min_rerank_score": 0.305,
+  "min_dense_score": 0.563
+}

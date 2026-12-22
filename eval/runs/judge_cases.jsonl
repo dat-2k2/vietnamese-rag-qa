@@ -1,0 +1,24 @@
+{"id":"j01","expected":2,"score":2,"reason":"Đáp án đúng với đáp án tham chiếu."}
+{"id":"j02","expected":2,"score":2,"reason":"Đáp án đúng nội dung yêu cầu về 24 giờ liên tục mỗi tuần, nhưng có thêm thông tin không liên quan đến câu hỏi."}
+{"id":"j03","expected":2,"score":2,"reason":"Câu trả lời đúng nội dung đáp án tham chiếu."}
+{"id":"j04","expected":0,"score":0,"reason":"Sai nội dung về thời gian làm việc không quá 08 giờ trong một ngày."}
+{"id":"j05","expected":2,"score":1,"reason":"Đáp án tham chiếu yêu cầu 02 ngày 02 tháng 9 và 01 ngày liền kề trước hoặc sau, trong khi câu trả lời chỉ nêu 02 ngày mà không cụ thể ngày nào và không đề cập đến ngày liền kề trước hoặc sau."}
+{"id":"j06","expected":0,"score":0,"reason":"Đáp án tham chiếu nêu lao động chưa thành niên là người chưa đủ 18 tuổi, trong khi câu trả lời chỉ nêu chưa đủ 16 tuổi. Câu trả lời thiếu chính xác về độ tuổi."}
+{"id":"j07","expected":2,"score":2,"reason":"Đáp án đúng với đáp án tham chiếu."}
+{"id":"j08","expected":1,"score":1,"reason":"Câu trả lời chỉ nêu năm 1070 và không đề cập đến tên vua Lý Thánh Tông."}
+{"id":"j09","expected":2,"score":2,"reason":"Câu trả lời nêu đúng năm 1070 và vua Lý Thánh Tông, đúng mọi ý mà câu hỏi yêu cầu."}
+{"id":"j10","expected":1,"score":1,"reason":"Đáp án nêu năm 1070 là đúng nhưng tên vua sai (Lê Thánh Tông thay vì Lý Thánh Tông)."}
+{"id":"j11","expected":2,"score":2,"reason":"Đáp án tham chiếu chỉ yêu cầu nêu diện tích đảo Tuần Châu, câu trả lời đã nêu đúng diện tích nhưng còn thêm thông tin về khoảng cách từ đảo đến bãi tắm Bãi Cháy. Tuy nhiên, thông tin thêm này không làm sai câu trả lời."}
+{"id":"j12","expected":0,"score":0,"reason":"Câu trả lời không đề cập đến thông tin về diện tích của đảo Tuần Châu như đáp án tham chiếu yêu cầu."}
+{"id":"j13","expected":1,"score":1,"reason":"Thiếu thông tin về số giờ tăng ca tối đa một ngày (không quá 50% số giờ làm việc bình thường trong 01 ngày)"}
+{"id":"j14","expected":2,"score":2,"reason":"Đáp án đúng theo yêu cầu của câu hỏi."}
+{"id":"j15","expected":1,"score":1,"reason":"Đúng về số phút nghỉ nhưng sai về thời gian nuôi con (đáp án là 12 tháng, câu trả lời là 24 tháng)."}
+{"id":"j16","expected":0,"score":0,"reason":"Câu trả lời đưa ra thời hạn 30 ngày thay vì 14 ngày làm việc như đáp án tham chiếu."}
+{"id":"j17","expected":2,"score":2,"reason":"Đáp án đúng và đầy đủ các ý của câu hỏi"}
+{"id":"j18","expected":0,"score":0,"reason":"Câu trả lời sai hoàn toàn so với đáp án tham chiếu."}
+{"id":"j19","expected":0,"score":0,"reason":"Câu trả lời sai hoàn toàn so với đáp án tham chiếu."}
+{"id":"j20","expected":0,"score":0,"reason":"Câu trả lời nêu Vifon là hãng đi đầu, trong khi đáp án tham chiếu là Acecook Việt Nam. Câu trả lời sai."}
+{"id":"j21","expected":2,"score":2,"reason":"Câu trả lời đúng nội dung đáp án tham chiếu."}
+{"id":"j22","expected":1,"score":1,"reason":"Câu trả lời chỉ đề cập đến phần trăm sản lượng lúa (58%) mà không đề cập đến phần trăm sản lượng trái cây (60%)."}
+{"id":"j23","expected":1,"score":1,"reason":"Đúng về phần lúa (58%), nhưng sai về phần trái cây (nên là 60% thay vì 90%)"}
+{"id":"j24","expected":0,"score":0,"reason":"Câu trả lời không đề cập đến số dân của đồng bằng sông Cửu Long như câu hỏi yêu cầu."}

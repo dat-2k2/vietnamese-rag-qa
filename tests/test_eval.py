@@ -66,8 +66,16 @@ def test_threshold_prefers_a_wrong_pass_over_a_wrong_refusal():
 
 def test_judge_reads_the_rubric_and_validates_the_score():
     assert run_eval.judge_prompt().startswith("Bạn là giám khảo")
-    row = run_eval.judge_one(FakeLLM('{"reason": "đủ", "score": 2}'), question(), "Hai [a.pdf]")
+    llm = FakeLLM('{"reason": "đủ", "score": 2}')
+    row = run_eval.judge_one(llm, question(), "Hai [a.pdf, tr. 1].", "rubric")
     assert (row.score, row.reason) == (2, "đủ")
+    assert llm.prompts[-1].endswith("CÂU TRẢ LỜI: Hai.")  # the judge never sees citations
     for bad in ("không phải json", '{"score": 5}', "{}"):
         with pytest.raises(LLMError):
-            run_eval.judge_one(FakeLLM(bad), question(), "Hai")
+            run_eval.judge_one(FakeLLM(bad), question(), "Hai", "rubric")
+
+
+def test_published_numbers_match_the_saved_runs():
+    results, summary = run_eval.render_report(common.load_questions("questions.jsonl"))
+    assert run_eval.RESULTS.read_text("utf-8") == results
+    assert summary in run_eval.README.read_text("utf-8")

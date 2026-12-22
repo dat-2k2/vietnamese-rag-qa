@@ -45,6 +45,6 @@
 {"id": "u05", "question": "Vượt đèn đỏ bằng xe máy bị phạt bao nhiêu tiền?", "answerable": false, "reference_answer": null, "gold": []}
 {"id": "u06", "question": "Đi tàu cao tốc từ Hạ Long ra đảo Cô Tô mất bao lâu?", "answerable": false, "reference_answer": null, "gold": []}
 {"id": "u07", "question": "Tỷ lệ đóng bảo hiểm xã hội hằng tháng của người lao động là bao nhiêu phần trăm?", "answerable": false, "reference_answer": null, "gold": []}
-{"id": "u08", "question": "Một bát phở bò tái có bao nhiêu gam protein?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "u08", "question": "Một bát phở bò tái có bao nhiêu calo?", "answerable": false, "reference_answer": null, "gold": []}
 {"id": "u09", "question": "Thủ tục ly hôn thuận tình gồm những bước nào?", "answerable": false, "reference_answer": null, "gold": []}
-{"id": "u10", "question": "Cầu Cần Thơ khánh thành ngày nào?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "u10", "question": "Cầu Mỹ Thuận do nước nào tài trợ xây dựng?", "answerable": false, "reference_answer": null, "gold": []}
