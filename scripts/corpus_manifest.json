@@ -1,0 +1,58 @@
+[
+  {
+    "file": "bo-luat-lao-dong-2019.pdf",
+    "title": "Bộ luật Lao động 2019 (45/2019/QH14)",
+    "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/11/30232/29070-1-2019993-99445-2019-qh14.pdf",
+    "sha256": "3c865f3d92ba23604e316360b902297ddbc0d1c394d3c08a466029a9d43b5b6c",
+    "license": "Vietnamese legal texts are not subject to copyright (Law on Intellectual Property, Art. 15)"
+  },
+  {
+    "file": "luat-bao-ve-du-lieu-ca-nhan-2025.pdf",
+    "title": "Luật Bảo vệ dữ liệu cá nhân 2025 (91/2025/QH15)",
+    "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45578/57730-1-2025971-97291-2025-qh15.pdf",
+    "sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+    "license": "Vietnamese legal texts are not subject to copyright (Law on Intellectual Property, Art. 15)"
+  },
+  {
+    "file": "tai-lieu-luat-can-cuoc-2023.docx",
+    "title": "Tài liệu tuyên truyền Luật Căn cước 2023",
+    "url": "https://storage-vnportal.vnpt.vn/btn-ubnd/6715/V%C4%82N%20B%E1%BA%A2N/CV%20130%20kem%201.docx",
+    "sha256": "adc4385477fc5e283a09bc699de3f5e4cc35477ae108ef0bf436531b1cf77edb",
+    "license": "Government leaflet; redistribution terms not stated, so it is downloaded and never committed"
+  },
+  {
+    "file": "wiki-pho.html",
+    "title": "Phở",
+    "url": "https://vi.wikipedia.org/w/index.php?oldid=75647145",
+    "sha256": null,
+    "license": "CC BY-SA 4.0, Vietnamese Wikipedia contributors"
+  },
+  {
+    "file": "wiki-vinh-ha-long.html",
+    "title": "Vịnh Hạ Long",
+    "url": "https://vi.wikipedia.org/w/index.php?oldid=75863673",
+    "sha256": null,
+    "license": "CC BY-SA 4.0, Vietnamese Wikipedia contributors"
+  },
+  {
+    "file": "wiki-van-mieu-quoc-tu-giam.html",
+    "title": "Văn Miếu – Quốc Tử Giám",
+    "url": "https://vi.wikipedia.org/w/index.php?oldid=75893178",
+    "sha256": null,
+    "license": "CC BY-SA 4.0, Vietnamese Wikipedia contributors"
+  },
+  {
+    "file": "wiki-truyen-kieu.html",
+    "title": "Truyện Kiều",
+    "url": "https://vi.wikipedia.org/w/index.php?oldid=75852029",
+    "sha256": null,
+    "license": "CC BY-SA 4.0, Vietnamese Wikipedia contributors"
+  },
+  {
+    "file": "wiki-dong-bang-song-cuu-long.html",
+    "title": "Đồng bằng sông Cửu Long",
+    "url": "https://vi.wikipedia.org/w/index.php?oldid=75904537",
+    "sha256": null,
+    "license": "CC BY-SA 4.0, Vietnamese Wikipedia contributors"
+  }
+]
