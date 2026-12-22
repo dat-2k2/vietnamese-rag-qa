@@ -40,7 +40,7 @@ class Settings(BaseSettings):
     # Generation
     llm_backend: Literal["ollama", "openai"] = "ollama"
     ollama_url: str = "http://localhost:11434"
-    ollama_model: str = "qwen3:4b"
+    ollama_model: str = "gemma3:4b"
     ollama_num_ctx: int = 8192
     openai_base_url: str = "https://api.openai.com/v1"
     openai_api_key: str = ""

@@ -20,6 +20,9 @@ dependencies = [
     "uvicorn==0.58.0",
 ]
 
+[project.scripts]
+vnrag = "vnrag.cli:main"
+
 [dependency-groups]
 dev = [
     "mypy==2.5.0",
@@ -53,7 +56,7 @@ src = ["src", "tests", "scripts", "eval"]
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S", "ANN"]
 # RUF001-3 flag "ambiguous" unicode, which is just Vietnamese text and dashes here.
-ignore = ["RUF001", "RUF002", "RUF003", "E501"]
+ignore = ["RUF001", "RUF002", "RUF003", "E501", "ANN401"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["S101", "ANN"]
