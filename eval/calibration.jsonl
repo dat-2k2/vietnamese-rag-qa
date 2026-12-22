@@ -1,0 +1,40 @@
+{"id": "c01", "question": "Người lao động nghỉ hằng tuần ít nhất bao nhiêu giờ liên tục?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "được nghỉ ít nhất 24 giờ liên tục"}]}
+{"id": "c02", "question": "Một ngày làm việc bình thường không được quá mấy tiếng?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "không quá 08 giờ trong 01 ngày"}]}
+{"id": "c03", "question": "Quốc khánh người lao động được nghỉ mấy ngày?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "Quốc khánh: 02 ngày"}]}
+{"id": "c04", "question": "Bao nhiêu tuổi thì được coi là lao động chưa thành niên?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "Lao động chưa thành niên là người lao động chưa đủ 18 tuổi"}]}
+{"id": "c05", "question": "Thế nào là dữ liệu cá nhân nhạy cảm?", "answerable": true, "reference_answer": null, "gold": [{"file": "luat-bao-ve-du-lieu-ca-nhan-2025.pdf", "quote": "Dữ liệu cá nhân nhạy cảm là dữ liệu cá nhân gắn liền với quyền riêng tư"}]}
+{"id": "c06", "question": "Khi nào thì dữ liệu cá nhân được phép công khai?", "answerable": true, "reference_answer": null, "gold": [{"file": "luat-bao-ve-du-lieu-ca-nhan-2025.pdf", "quote": "Dữ liệu cá nhân chỉ được công khai trong các trường hợp sau đây"}]}
+{"id": "c07", "question": "Người gốc Việt chưa rõ quốc tịch phải sống bao lâu mới được cấp giấy chứng nhận căn cước?", "answerable": true, "reference_answer": null, "gold": [{"file": "tai-lieu-luat-can-cuoc-2023.docx", "quote": "đang sinh sống liên tục từ 06 tháng trở lên"}]}
+{"id": "c08", "question": "Văn Miếu được dựng dưới triều vua nào?", "answerable": true, "reference_answer": null, "gold": [{"file": "wiki-van-mieu-quoc-tu-giam.html", "quote": "Văn Miếu được xây dựng từ năm 1070"}]}
+{"id": "c09", "question": "Đảo Tuần Châu rộng bao nhiêu?", "answerable": true, "reference_answer": null, "gold": [{"file": "wiki-vinh-ha-long.html", "quote": "đảo Tuần Châu là một đảo đất rộng khoảng 3 km vuông"}]}
+{"id": "c10", "question": "Đồng bằng sông Cửu Long có bao nhiêu dân?", "answerable": true, "reference_answer": null, "gold": [{"file": "wiki-dong-bang-song-cuu-long.html", "quote": "dân số 15,7 triệu người (2024)"}, {"file": "wiki-dong-bang-song-cuu-long.html", "quote": "tổng dân số là 15,7 triệu người"}]}
+{"id": "c11", "question": "Sa thải bà bầu được không?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "đối với người lao động vì lý do kết hôn, mang thai"}]}
+{"id": "c12", "question": "Tăng ca một năm tối đa mấy tiếng?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "không quá 200 giờ trong 01 năm"}]}
+{"id": "c13", "question": "Mẹ nuôi con nhỏ mỗi ngày được nghỉ thêm bao nhiêu phút?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "được nghỉ mỗi ngày 60 phút"}]}
+{"id": "c14", "question": "Nghỉ làm rồi thì bao lâu công ty phải trả hết tiền?", "answerable": true, "reference_answer": null, "gold": [{"file": "bo-luat-lao-dong-2019.pdf", "quote": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động"}]}
+{"id": "c15", "question": "Quảng cáo làm phiền quá, tôi bắt họ dừng được không?", "answerable": true, "reference_answer": null, "gold": [{"file": "luat-bao-ve-du-lieu-ca-nhan-2025.pdf", "quote": "có quyền yêu cầu ngừng nhận thông tin từ dịch vụ quảng cáo"}]}
+{"id": "c16", "question": "App mạng xã hội có được nghe lén cuộc gọi của tôi không?", "answerable": true, "reference_answer": null, "gold": [{"file": "luat-bao-ve-du-lieu-ca-nhan-2025.pdf", "quote": "Không nghe lén, nghe trộm hoặc ghi âm cuộc gọi"}]}
+{"id": "c17", "question": "Sổ đỏ ghi số chứng minh cũ thì có phải làm lại không?", "answerable": true, "reference_answer": null, "gold": [{"file": "tai-lieu-luat-can-cuoc-2023.docx", "quote": "được giữ nguyên giá trị sử dụng"}]}
+{"id": "c18", "question": "Hãng nào đi đầu làm phở gói?", "answerable": true, "reference_answer": null, "gold": [{"file": "wiki-pho.html", "quote": "Đi đầu trong sản xuất phở ăn liền là Acecook Việt Nam"}]}
+{"id": "c19", "question": "Gã họ Mã mua nàng Kiều hết bao nhiêu tiền?", "answerable": true, "reference_answer": null, "gold": [{"file": "wiki-truyen-kieu.html", "quote": "mua về với giá 400 lượng vàng"}]}
+{"id": "c20", "question": "Miền Tây làm ra bao nhiêu phần lúa của cả nước?", "answerable": true, "reference_answer": null, "gold": [{"file": "wiki-dong-bang-song-cuu-long.html", "quote": "58% sản lượng lúa cả nước"}]}
+{"id": "n01", "question": "Giá vàng hôm nay là bao nhiêu?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n02", "question": "Cách đăng ký kết hôn với người nước ngoài?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n03", "question": "Ai vô địch World Cup 2022?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n04", "question": "Thuế thu nhập cá nhân tính như thế nào?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n05", "question": "Khách sạn nào ở Hạ Long rẻ nhất?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n06", "question": "Cách nấu bún bò Huế?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n07", "question": "Nguyễn Trãi sinh năm nào?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n08", "question": "Mức phạt khi không đội mũ bảo hiểm?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n09", "question": "Học phí Đại học Cần Thơ là bao nhiêu?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n10", "question": "Số điện thoại tổng đài hỗ trợ VNeID là gì?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n11", "question": "Thưởng Tết tối thiểu là mấy tháng lương?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n12", "question": "Làm thẻ căn cước xong bao nhiêu ngày thì nhận được thẻ?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n13", "question": "Quán phở nào ở Hà Nội được sao Michelin?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n14", "question": "Thuê thuyền thăm hang Sửng Sốt giá bao nhiêu?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n15", "question": "Văn Miếu mở cửa lúc mấy giờ?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n16", "question": "Nguyễn Du mất vì bệnh gì?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n17", "question": "Luật An ninh mạng có hiệu lực từ ngày nào?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n18", "question": "Nhân sự bảo vệ dữ liệu cá nhân phải có bằng cấp gì?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n19", "question": "Người giúp việc gia đình được trả lương tối thiểu bao nhiêu tiền?", "answerable": false, "reference_answer": null, "gold": []}
+{"id": "n20", "question": "Sân bay Cần Thơ có bao nhiêu chuyến bay mỗi ngày?", "answerable": false, "reference_answer": null, "gold": []}

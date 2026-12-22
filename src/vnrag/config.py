@@ -34,8 +34,8 @@ class Settings(BaseSettings):
     rrf_k: int = 60
 
     # Refusal gates, calibrated by `eval/calibrate.py` on questions outside the eval set
-    min_rerank_score: float = 0.05
-    min_dense_score: float = 0.45
+    min_rerank_score: float = 0.305
+    min_dense_score: float = 0.563
 
     # Generation
     llm_backend: Literal["ollama", "openai"] = "ollama"

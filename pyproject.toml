@@ -65,7 +65,7 @@ ignore = ["RUF001", "RUF002", "RUF003", "E501", "ANN401"]
 python_version = "3.12"
 strict = true
 files = ["src", "scripts", "eval"]
-mypy_path = "src"
+mypy_path = "src:eval"
 explicit_package_bases = true
 
 [[tool.mypy.overrides]]
