@@ -1,0 +1,74 @@
+[project]
+name = "vnrag"
+version = "0.1.0"
+description = "End-to-end RAG question answering over Vietnamese documents"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "beautifulsoup4==4.15.0",
+    "fastapi==0.168.4",
+    "httpx==0.29.0",
+    "lxml==6.2.1",
+    "pydantic-settings==2.16.4",
+    "pypdfium2==5.16.0",
+    "python-docx==1.2.0",
+    "python-multipart==0.0.37",
+    "qdrant-client==1.21.0",
+    "sentence-transformers==6.3.0",
+    "torch==2.16.0",
+    "uvicorn==0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "mypy==2.5.0",
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+    "ruff==0.17.8",
+    "types-beautifulsoup4==4.12.0.20250516",
+    "types-lxml==2026.2.16",
+]
+
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vnrag"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "scripts", "eval"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S", "ANN"]
+# RUF001-3 flag "ambiguous" unicode, which is just Vietnamese text and dashes here.
+ignore = ["RUF001", "RUF002", "RUF003", "E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "ANN"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "scripts", "eval"]
+mypy_path = "src"
+explicit_package_bases = true
+
+[[tool.mypy.overrides]]
+module = ["pypdfium2.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
