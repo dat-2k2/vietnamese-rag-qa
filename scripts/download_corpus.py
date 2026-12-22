@@ -1,5 +1,7 @@
 """Download the demo corpus listed in corpus_manifest.json into data/raw.
 
+With --api, also send every file to a running server's /ingest endpoint.
+
 PDF and DOCX files are verified against a pinned SHA-256. Wikipedia pages are pinned by revision
 id instead: the article text is fixed, but the surrounding page HTML changes on every request.
 """
@@ -44,9 +46,23 @@ def fetch(client: httpx.Client, url: str, attempts: int = 4) -> bytes:
     raise AssertionError("unreachable")
 
 
+def ingest(api: str, path: Path, title: str) -> None:
+    with path.open("rb") as handle:
+        response = httpx.post(
+            f"{api.rstrip('/')}/ingest",
+            files={"file": (path.name, handle)},
+            data={"title": title},
+            timeout=1800,
+        )
+    response.raise_for_status()
+    result = response.json()
+    print(f"ingested     {path.name}: {result['chunks']} chunks in {result['seconds']:.0f}s")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=Path("data/raw"))
+    parser.add_argument("--api", help="server to ingest into, e.g. http://localhost:8000")
     args = parser.parse_args()
     out: Path = args.out
     out.mkdir(parents=True, exist_ok=True)
@@ -73,6 +89,10 @@ def main() -> int:
             target.write_bytes(content)
             print(f"downloaded   {target} ({len(content) / 1024:.0f} KB)")
             time.sleep(1)  # stay polite with Wikipedia
+    if args.api:
+        for source in sources:
+            if (out / source["file"]).exists():
+                ingest(args.api, out / source["file"], source["title"])
     return 1 if failures else 0
 
 
